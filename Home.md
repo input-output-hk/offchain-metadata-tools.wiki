@@ -1,1 +1,1 @@
-Welcome to the offchain-metadata-tools wiki!
+- [Release Checklist](https://github.com/input-output-hk/offchain-metadata-tools/wiki/Release-checklist)
