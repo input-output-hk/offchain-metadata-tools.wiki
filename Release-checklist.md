@@ -13,7 +13,7 @@ _It is assumed that offchain-metadata-tools have been deployed to testnet infras
 
 - [ ] Download release artifacts from the release page and make them available on `$PATH`.
 
-- [ ] Go over e2e acceptance tests -> https://github.com/input-output-hk/offchain-metadata-tools/tree/master/test/acceptance
+- [ ] Go over e2e acceptance tests -> https://github.com/input-output-hk/offchain-metadata-tools/tree/master/test/Acceptance.md
 
 - [ ] Run locally automated scenarios from https://github.com/input-output-hk/offchain-metadata-tools/tree/master/token-metadata-creator/test
 ```
